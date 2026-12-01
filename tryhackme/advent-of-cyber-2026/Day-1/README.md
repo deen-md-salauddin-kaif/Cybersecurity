@@ -62,15 +62,15 @@ The main objective was to identify suspicious user accounts, investigate account
 
 ## Screenshots
 
-Screenshots demonstrating the practical activities will be added here.
+Screenshots demonstrating the practical activities will be added screenshots folder.
 
 | Screenshot | Description |
 |---|---|
-| 01-Local-Users.png | Existing Windows user accounts |
-| 02-Administrators-Group.png | Members of the Administrators group |
-| 03-Event-ID-4720.png | Account creation events |
-| 04-Event-ID-4624.png | Successful login events |
-| 05-Account-Disabled.png | Disabling the suspicious account |
+| 01-Local-Users | Existing Windows user accounts |
+| 02-Administrators-Group | Members of the Administrators group |
+| 03-Event-ID-4720 | Account creation events |
+| 04-Event-ID-4624 | Successful login events |
+| 05-Account-Disabled| Disabling the suspicious account |
 
 ## Security Lessons Learned
 
