@@ -1,4 +1,4 @@
-# Authentication Bypass Using SQL Injection
+# Day-10 Web SQL Injection
 
 ## Overview
 
